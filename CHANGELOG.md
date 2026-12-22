@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.36](https://github.com/cedricziel/node-red-contrib-baserow/compare/v0.1.35...v0.1.36) (2026-12-22)
+
+
+### Bug Fixes
+
+* update bump axios from 1.20.0 to 1.21.0 ([#154](https://github.com/cedricziel/node-red-contrib-baserow/issues/154)) ([c2396ae](https://github.com/cedricziel/node-red-contrib-baserow/commit/c2396ae7c59ce7c62eb05e5043789a47519908f2))
+* update bump axios from 1.21.0 to 1.21.1 ([#158](https://github.com/cedricziel/node-red-contrib-baserow/issues/158)) ([ad018ae](https://github.com/cedricziel/node-red-contrib-baserow/commit/ad018aea25df065df84ef8ee94e03bef639b330b))
+* update bump node-red from 4.1.11 to 5.0.9 ([#153](https://github.com/cedricziel/node-red-contrib-baserow/issues/153)) ([39c8b03](https://github.com/cedricziel/node-red-contrib-baserow/commit/39c8b0329b9bfb80424dc7a381948a5842208274))
+* update bump node-red from 5.0.10 to 5.0.11 ([#163](https://github.com/cedricziel/node-red-contrib-baserow/issues/163)) ([b1468a1](https://github.com/cedricziel/node-red-contrib-baserow/commit/b1468a12efaf9a80b6d15d6f85a114997c415c02))
+* update bump node-red from 5.0.9 to 5.0.10 ([#161](https://github.com/cedricziel/node-red-contrib-baserow/issues/161)) ([d0535aa](https://github.com/cedricziel/node-red-contrib-baserow/commit/d0535aad59cf35892aee9d5acc4d3453a531d0f5))
+* update bump prettier from 3.9.10 to 3.10.1 ([#160](https://github.com/cedricziel/node-red-contrib-baserow/issues/160)) ([0a800ce](https://github.com/cedricziel/node-red-contrib-baserow/commit/0a800ceffae2073a7cf88d31e0e03b741c999f3a))
+* update bump ws from 8.22.0 to 8.22.1 ([#156](https://github.com/cedricziel/node-red-contrib-baserow/issues/156)) ([9144a6b](https://github.com/cedricziel/node-red-contrib-baserow/commit/9144a6b38a989a729f435a5ffa007c71778197a7))
+* update bump ws from 8.22.1 to 8.23.0 ([#159](https://github.com/cedricziel/node-red-contrib-baserow/issues/159)) ([8ffd9c4](https://github.com/cedricziel/node-red-contrib-baserow/commit/8ffd9c4510e6f1a16025dfcf762e59b2e2ba2caa))
+
 ## [0.1.35](https://github.com/cedricziel/node-red-contrib-baserow/compare/v0.1.34...v0.1.35) (2026-10-15)
 
 
